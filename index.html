@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Para Ti ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <!-- ===== BACKGROUND ===== -->
+    <div id="stars"></div>
+    <div class="moon"></div>
+    <div class="overlay"></div>
+
+    <!-- ===== ENVELOPE PAGE ===== -->
+    <section id="envelopePage" class="page active">
+        <h1>Para alguien muy especial…</h1>
+        <p class="sub-title">✦ tengo algo para ti ✦</p>
+        <div id="envelope">
+            <div class="envelope-back"></div>
+            <div class="letter-preview">
+                <span class="heart-icon">❤️</span>
+            </div>
+            <div class="seal" id="waxSeal">J❤️M</div>
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+        </div>
+        <span class="click-hint">✦ haz clic para abrir ✦</span>
+    </section>
+
+    <!-- ===== LETTER PAGE ===== -->
+    <section id="letterPage" class="page">
+        <div class="memory-layout">
+            <img src="her.jpeg" class="side-photo left-photo" alt="Ella" />
+            <div class="paper">
+                <h2>
+                    <span class="heart-deco">❤</span>
+                    Mi amor
+                    <span class="heart-deco">❤</span>
+                </h2>
+                <div id="letterWrapper">
+                    <div id="letter"></div>
+                    <span id="cursor">|</span>
+                </div>
+                <button id="heartButton" aria-label="corazón">❤️</button>
+                <!-- floating particles container -->
+                <div id="particlesContainer"></div>
+            </div>
+            <img src="you.jpeg" class="side-photo right-photo" alt="Tú" />
+        </div>
+    </section>
+
+    <!-- ===== FINAL PAGE ===== -->
+    <section id="finalPage" class="page">
+        <div class="final-box">
+            <h1>Gracias por existir</h1>
+            <p class="sub-grace">porque después de todo…</p>
+            <h2>existe un <br /><span>NOSOTROS ❤️</span></h2>
+            <div class="signature">
+                <span class="small-heart">❤</span> jm <span class="small-heart">❤</span>
+            </div>
+        </div>
+        <div class="floating-hearts-container" id="heartContainer"></div>
+    </section>
+
+    <!-- ===== MUSIC ===== -->
+    <audio id="music" loop>
+        <source src="locos.mp3" type="audio/mpeg" />
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
